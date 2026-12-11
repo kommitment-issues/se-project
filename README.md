@@ -4,7 +4,7 @@ Section: 9413-AY226
 
 Document date: 2026-12-11
 
-Project: Not yet selected. The team vote is pending.
+Project: Campus Lost and Found (Idea 2), selected by majority vote.
 
 Repository: https://github.com/kommitment-issues/se-project
 

@@ -12,15 +12,15 @@ Team roles and GitHub usernames: [TEAM.md](TEAM.md)
 
 Repository: https://github.com/kommitment-issues/se-project
 
-Project idea: <SELECTED_IDEA>
+Project idea: Idea 2 - Campus Lost and Found
 
 ## Interview plan
 
 | User | Relevant user group | Planned date and time | Interviewer |
 |---|---|---|---|
-| <USER_1_NAME> | <USER_GROUP> | <DATE_TIME> | <MEMBER_NAME> |
-| <USER_2_NAME> | <USER_GROUP> | <DATE_TIME> | <MEMBER_NAME> |
-| <USER_3_NAME_IF_APPLICABLE> | <USER_GROUP> | <DATE_TIME> | <MEMBER_NAME> |
+| User 1 | College student / classmate | 2026-12-15, 1:00 p.m. (Asia/Manila) | Kommitment Issues team (all four members) |
+| User 2 | College student / classmate | 2026-12-15, 1:00 p.m. (Asia/Manila) | Kommitment Issues team (all four members) |
+| User 3 | College student / classmate | 2026-12-15, 1:00 p.m. (Asia/Manila) | Kommitment Issues team (all four members) |
 
 ## Interview questions
 

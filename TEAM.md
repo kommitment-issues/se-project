@@ -6,3 +6,4 @@ Document date: 2026-12-11
 
 - Maria Fatima Hanginon (@hanginon-dev) - Developer, Sprint 1
 - Beomarc Andrew D. Cartoneros (@NotKaede-11) - Product Ownder, Sprint 1
+- Marc Restan Revilloza (@GinEverywhere) - Developer, Sprint 1

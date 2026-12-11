@@ -18,9 +18,9 @@ Project idea: Idea 2 - Campus Lost and Found
 
 | User | Relevant user group | Planned date and time | Interviewer |
 |---|---|---|---|
-| User 1 | College student / classmate | 2026-12-15, 1:00 p.m. (Asia/Manila) | Kommitment Issues team (all four members) |
-| User 2 | College student / classmate | 2026-12-15, 1:00 p.m. (Asia/Manila) | Kommitment Issues team (all four members) |
-| User 3 | College student / classmate | 2026-12-15, 1:00 p.m. (Asia/Manila) | Kommitment Issues team (all four members) |
+| Hoby Ace Jerico Josol | College student / classmate | 2026-12-15, 1:00 p.m. (Asia/Manila) | Kommitment Issues team (all four members) |
+| Christian Ezekiel Carvajal | College student / classmate | 2026-12-15, 1:00 p.m. (Asia/Manila) | Kommitment Issues team (all four members) |
+| Axeil Achia Escabal | College student / classmate | 2026-12-15, 1:00 p.m. (Asia/Manila) | Kommitment Issues team (all four members) |
 
 ## Interview questions
 

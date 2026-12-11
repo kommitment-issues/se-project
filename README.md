@@ -4,17 +4,17 @@ Section: 9413-AY226
 
 Document date: 2026-12-11
 
-Project: <PROJECT_NAME_OR_NOT_YET_SELECTED>
+Project: Not yet selected. The team vote is pending.
 
 Repository: https://github.com/kommitment-issues/se-project
 
-Project Board: https://github.com/orgs/kommitment-issues/projects/<PROJECT_NUMBER>
+Project Board: https://github.com/orgs/kommitment-issues/projects/1
 
 ## Working Agreement
 
 ### Sprint 1 roles
 
-- Product Owner: Beomarc Andrew Cartoneros
+- Product Owner: Beomarc Andrew D. Cartoneros
 - Scrum Master: Marco Enrico Go
 - Developers: Maria Fatima Hanginon, Marc Restan Revilloza
 
@@ -22,12 +22,12 @@ Roles rotate every sprint.
 
 | Question | Our agreement |
 |---|---|
-| Where do we talk? | <COMMUNICATION_CHANNELS_AND_WHAT_EACH_IS_FOR> |
-| When do we meet? | <DAILY_CHECK_IN_AND_SPRINT_MEETING_SCHEDULE> |
-| How fast do we reply? | <RESPONSE_TIME_ON_SCHOOL_DAYS> |
-| How do we decide? | <DECISION_AND_TIE_BREAKING_RULES> |
-| What if someone cannot finish a task? | <WHEN_AND_HOW_TO_NOTIFY_THE_SCRUM_MASTER> |
-| What if someone stops contributing? | <TEAM_DISCUSSION_AND_INSTRUCTOR_ESCALATION_PROCESS> |
+| Where do we talk? | We use our Messenger group chat for quick updates and blockers, and GitHub issues for tasks and decisions that affect the work. |
+| When do we meet? | We post a short Daily Scrum update in chat by 9 p.m. on weekdays and hold sprint meetings on lab day. |
+| How fast do we reply? | We reply within 24 hours on school days. |
+| How do we decide? | We discuss the options, then take a majority vote. The Product Owner breaks ties on priorities. |
+| What if someone cannot finish a task? | We tell the Scrum Master at least two days before the deadline when possible. If the blocker comes up later, we flag it as soon as we know so the team can adjust the work. |
+| What if someone stops contributing? | We check in with the teammate first and agree on what they can take on. If the problem continues, we raise it with the instructor. |
 
 ## Definition of Done
 
@@ -38,18 +38,18 @@ Roles rotate every sprint.
 - [ ] README or related documentation is updated when behavior or agreements change.
 - [ ] AI assistance is recorded in AI_LOG.md when used.
 
-Team agreement confirmed on: <DATE_AFTER_ALL_MEMBERS_REVIEW>
+Team agreement confirmed on: 2026-12-11
 
 ## Team Reflection
 
 ### 1. Which Agile value will be hardest for our team, and why?
 
-<RESPONSE>
+“Customer collaboration over contract negotiation” will likely be the hardest Agile value for our team to sustain. Student organization officers, classmates, and campus staff have busy schedules, so getting feedback during every two-week sprint may be difficult. If we book short check-ins early, we can test our assumptions with users before we build too much around them.
 
 ### 2. Which risk did the AI get wrong or exaggerate, and how did we know?
 
-<RESPONSE>
+The AI may have overstated how often two people would try to claim the same item on our campus board. Based on the small audience we expect, we would prioritize false claims and posts that expose student IDs, then revisit that ranking after a pilot. We would still make the status change conditional on the item being unclaimed, so only one claim can succeed.
 
 ### 3. What will our Scrum Master do if a task is stuck in In Progress for too long?
 
-<RESPONSE>
+Our team treats a task as stuck if it stays in In Progress for more than two school days without a commit, issue comment, or Daily Scrum update. Marco will message the assignee to find out whether the blocker is technical, unclear scope, or a schedule conflict. If it is still blocked 24 hours later, he will raise it in the group chat so we can pair on the fix, split the task, or reassign part of it.

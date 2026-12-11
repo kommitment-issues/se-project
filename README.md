@@ -34,7 +34,7 @@ Roles rotate every sprint.
 - [ ] Meets the acceptance criteria in the issue.
 - [ ] Reviewed by at least one other team member.
 - [ ] All applicable tests or document checks pass; results are recorded in the issue or pull request.
-- [ ] Contains no passwords, tokens, or private personal data in code or public documents.
+- [ ] Contains no passwords or tokens; personal information appears in public documents only with the person's permission and when needed for the task.
 - [ ] README or related documentation is updated when behavior or agreements change.
 - [ ] AI assistance is recorded in AI_LOG.md when used.
 

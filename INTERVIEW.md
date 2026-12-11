@@ -6,7 +6,7 @@ Section: 9413-AY226
 
 Document date: 2026-12-11
 
-Members: Beomarc Andrew Cartoneros, Marco Enrico Go, Maria Fatima Hanginon, Marc Restan Revilloza
+Members: Beomarc Andrew D. Cartoneros, Marco Enrico Go, Maria Fatima Hanginon, Marc Restan Revilloza
 
 Team roles and GitHub usernames: [TEAM.md](TEAM.md)
 

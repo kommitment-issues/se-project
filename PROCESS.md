@@ -40,8 +40,8 @@ These baseline dates are provisional until checked against the class schedule.
 | Sprint | Start date | End date |
 |---|---|---|
 | Sprint 0 — Preparation | 2026-12-11 | 2026-12-17 |
-| Sprint 1 | 2027-01-04 | 2027-01-17 |
-| Sprint 2 | 2027-01-18 | 2027-01-31 |
+| Sprint 1 | 2027-01-04 | 2027-01-14 |
+| Sprint 2 | 2027-01-18 | 2027-01-28 |
 
 ## Risk review
 

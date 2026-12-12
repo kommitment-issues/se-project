@@ -35,8 +35,6 @@ We can test a small workflow each sprint, such as event check-in with organizati
 
 ## Sprint dates
 
-These baseline dates are provisional until checked against the class schedule.
-
 | Sprint | Start date | End date |
 |---|---|---|
 | Sprint 0 — Preparation | 2026-12-11 | 2026-12-17 |

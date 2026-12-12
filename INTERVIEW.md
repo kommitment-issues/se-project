@@ -24,11 +24,11 @@ Project idea: Idea 2 - Campus Lost and Found
 
 ## Interview questions
 
-1. <QUESTION_ABOUT_THE_USERS_CURRENT_PROCESS>
-2. <QUESTION_ABOUT_THE_MOST_RECENT_TIME_THEY_FACED_THE_PROBLEM>
-3. <QUESTION_ABOUT_HOW_OFTEN_THE_PROBLEM_OCCURS>
-4. <QUESTION_ABOUT_THE_HARDEST_PART_OF_THE_CURRENT_PROCESS>
-5. <QUESTION_ABOUT_CURRENT_TOOLS_OR_WORKAROUNDS>
-6. <QUESTION_ABOUT_THE_TIME_COST_OR_IMPACT_OF_THE_PROBLEM>
-7. <QUESTION_ABOUT_WHAT_A_SUCCESSFUL_OUTCOME_LOOKS_LIKE>
-8. <QUESTION_ABOUT_CONSTRAINTS_ACCESSIBILITY_OR_PRIVACY_CONCERNS>
+1. Have you ever lost something on campus, or found something that belonged to someone else? What happened?
+2. What did you do to try to get it back (or to return it)?
+3. Where do you currently go to report or ask about lost items? How well does that work?
+4. What is the most frustrating part of that process?
+5. What would you want to see in a lost and found app? What must it have?
+6. How would you feel about posting a photo of a found item? What should be hidden, like names on an ID?
+7. How would you prove an item is yours? What proof would be fair but not too hard?
+8. (Staff/admin) Who should approve claims, and how much time can you give to checking them?

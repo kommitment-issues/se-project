@@ -16,11 +16,13 @@ Project idea: Idea 2 - Campus Lost and Found
 
 ## Interview plan
 
+Schedule status: Tentative; reconfirm the exact time with the interviewees and team.
+
 | User | Relevant user group | Planned date and time | Interviewer |
 |---|---|---|---|
-| Hoby Ace Jerico Josol | College Student | 2026-12-15, 1:00 p.m. (Asia/Manila) | Kommitment Issues team (all four members) |
-| Christian Ezekiel Carvajal | College Student | 2026-12-15, 1:00 p.m. (Asia/Manila) | Kommitment Issues team (all four members) |
-| Axeil Achia Escabal | College Student | 2026-12-15, 1:00 p.m. (Asia/Manila) | Kommitment Issues team (all four members) |
+| Hoby Ace Jerico Josol | College Student | 2026-12-15, after 1:00 p.m. (Asia/Manila); exact time to be confirmed | Kommitment Issues team (all four members) |
+| Christian Ezekiel Carvajal | College Student | 2026-12-15, after 1:00 p.m. (Asia/Manila); exact time to be confirmed | Kommitment Issues team (all four members) |
+| Axeil Achia Escabal | College Student | 2026-12-15, after 1:00 p.m. (Asia/Manila); exact time to be confirmed | Kommitment Issues team (all four members) |
 
 ## Interview questions
 

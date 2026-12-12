@@ -31,4 +31,4 @@ Project idea: Idea 2 - Campus Lost and Found
 5. What would you want to see in a lost and found app? What must it have?
 6. How would you feel about posting a photo of a found item? What should be hidden, like names on an ID?
 7. How would you prove an item is yours? What proof would be fair but not too hard?
-8. (Staff/admin) Who should approve claims, and how much time can you give to checking them?
+8. Who do you think should verify or approve item claims on campus so the handover feels safe (e.g., student council, guards, or admin)?

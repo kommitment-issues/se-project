@@ -22,3 +22,16 @@ Repository: https://github.com/kommitment-issues/se-project
 - How we checked it: We compared the privacy points against the National Privacy Commission copy of RA 10173 and reviewed all 16 generated risks against our campus workflows, four-person team size, and one-semester schedule, recording our Agree, Disagree, or Unsure verdicts and reasons in PROCESS.md.
 - What we changed: We marked our team verdicts on all 16 risks, added the two missed risks, selected our top three risks and mitigations for each idea in PROCESS.md, and noted that claim status updates should be conditional on the item still being unclaimed.
 - Reviewed by: Beomarc Andrew D. Cartoneros (2026-12-11); Maria Fatima Hanginon, Marc Restan Revilloza, and Marco Enrico Go (2026-12-13).
+
+## 2026-12-17 - Lab 3 planning entry
+
+- Team: Kommitment Issues
+- Tool: ChatGPT (Codex)
+- What we asked: Turn the chosen Campus Lost and Found idea into a project charter, a prioritized backlog, a risk register and materials for planning poker and Sprint 1. Recommend a practical stack for a four-person team.
+- What it gave us: A suggested web stack, four epics, twelve backlog items, ten scored risks, a voting sheet and a suggested first sprint covering posting, browsing and viewing reports. Codex created the four epic issues and twelve linked stories on GitHub.
+- What was wrong or missing: No interview results, personal availability or team votes were available. The last recorded sprint end date does not establish the final course deadline.
+- How we checked it: Codex compared the plan with the Week 3 handout, TEAM.md, the selected idea, the interview plan and the sprint dates and risks in PROCESS.md. The team still needs to review the proposed scope and estimates.
+- What we changed: Simplified the original framework proposal to plain PHP, SQLite, HTML and CSS with optional JavaScript so we can start with familiar tools. Marked user needs as assumptions, separated optional photos from text posting and kept the proposed sprint assignments open for discussion.
+- Reviewed by: Team review pending. Record the reviewers and date after the session.
+
+The independent AI estimate comparison is pending planning poker. Add the comparison prompt, results, three largest differences and the team's decisions after reviewing [ESTIMATES.md](ESTIMATES.md).

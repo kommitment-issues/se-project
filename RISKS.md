@@ -16,3 +16,30 @@ Likelihood (L) and impact (I) run from 1 (low) to 3 (high). Score = L × I. Owne
 | 8 | Two confirmations overwrite the same handover. | Technical | 1 | 3 | 3 | Mitigate — Update only an unclaimed record and test two simultaneous confirmations. | Marc Restan Revilloza | Both attempts return success for one listing. |
 | 9 | Only one member can recreate the demo database. | People | 2 | 2 | 4 | Mitigate — Document setup and have a second member recreate the sample listings from a clean checkout. | Marco Enrico Go | The second member needs the original developer's local files. |
 | 10 | A claimed or hidden listing still appears available in search. | Technical | 2 | 2 | 4 | Mitigate — Reuse visibility rules on browse, search and detail pages and retest after each status change. | Maria Fatima Hanginon | A hidden record appears in filtered results. |
+
+
+## Risk Monitoring and Verification
+
+### False ownership claims
+- Require a distinguishing detail absent from the public listing.
+- Restrict access to submitted ownership clues.
+- Test claims containing incorrect information.
+- Prevent duplicate handover confirmations.
+
+### Physical custody and handover
+The proposed handover procedure requires the finder or designated moderator to confirm who holds the item before arranging collection.
+
+The listing should remain unclaimed until physical handover is completed. Disputed claims should be paused until an authorized reviewer resolves them.
+
+The actual campus handover procedure still needs confirmation with relevant users or staff.
+
+### Privacy verification
+- Use fictional information during testing.
+- Keep private ownership clues out of public listings.
+- Verify that unauthorized users cannot access claims.
+- Test whether hidden listings remain inaccessible through search results and direct links.
+
+### Risk review frequency
+The team will review the risk register during sprint planning and at the midpoint of each sprint.
+
+Risk owners should report warning signs and recommend adjustments when likelihood or impact changes.

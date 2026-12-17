@@ -31,3 +31,21 @@ Start with one path from posting to viewing. These [backlog items](BACKLOG.md) a
 
 - [Risk 1](RISKS.md) — The first form sets the standard for what becomes public. Beomarc will check the warning and compare public fields with the stored record using fictional data.
 - [Risk 3](RISKS.md) — This is the first sprint, so the team has no measured velocity. Marco will compare progress against confirmed availability at the midpoint and flag any missing owner.
+
+## Sprint Monitoring and Coordination
+### Sprint schedule
+Sprint start: January 5, 2027
+Mid-sprint progress check: January 12, 2027
+Sprint review and retrospective: January 18, 2027
+
+### Progress monitoring
+The Scrum Master will monitor the GitHub Project Board and coordinate progress updates throughout Sprint 1.
+
+Check for blocked tasks during weekday updates.
+Follow up on tasks without progress for two school days.
+Coordinate assistance when members encounter blockers.
+Review remaining work at the midpoint of the sprint.
+Recommend scope adjustments when necessary.
+
+### Contingency plan
+If the team falls behind, prioritize creating and browsing text-based item reports. Optional photo uploads and advanced filtering can remain in the backlog until the core workflow is stable.

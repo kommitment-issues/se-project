@@ -10,12 +10,12 @@ Confirmed capacity uses the charter's planning assumption of three hours per mem
 
 Possible meeting windows are Mondays, Fridays and Sundays, plus Wednesday and Thursday afternoons. These are class-free windows only.
 
-| Member | Role in Sprint 1 | Planned focus |
-|---|---|---|
-| Beomarc Andrew D. Cartoneros | Product Owner | Reviewing the posting flow and testing the demo |
-| Marco Enrico Go | Scrum Master | Coordinating the sprint and testing setup on a second machine |
-| Maria Fatima Hanginon | Developer | The form, validation and test data |
-| Marc Restan Revilloza | Developer | The listing query and visibility checks |
+| Member | Role in Sprint 1 | Capacity / time constraint | Planned focus |
+|---|---|---|---|
+| Beomarc Andrew D. Cartoneros | Product Owner | ~3 hrs/week; reduced by prelim exams (Jan 5–18) | Reviewing the posting flow and testing the demo |
+| Marco Enrico Go | Scrum Master | ~3 hrs/week; reduced by prelim exams (Jan 5–18) | Coordinating the sprint and testing setup on a second machine |
+| Maria Fatima Hanginon | Developer | ~3 hrs/week; reduced by prelim exams (Jan 5–18) | The form, validation and test data |
+| Marc Restan Revilloza | Developer | ~3 hrs/week; reduced by prelim exams (Jan 5–18) | The listing query and visibility checks |
 
 ## Items
 

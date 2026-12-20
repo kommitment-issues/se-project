@@ -27,7 +27,7 @@ The team starts with one path from posting to viewing. These [backlog items](BAC
 | [B02](https://github.com/kommitment-issues/se-project/issues/13) · Browse recent listings | 3 | Marc Restan Revilloza |
 | [B03](https://github.com/kommitment-issues/se-project/issues/14) · Open a listing from the results | 2 | Beomarc Andrew D. Cartoneros |
 
-**Total points** — 8 points (3 + 3 + 2). Marco can coordinate an end-to-end test with two fictional accounts. If capacity is short, simplify the detail view or revise the goal before committing to it.
+**Total points** — 8 points (3 + 3 + 2). Marco can coordinate an end-to-end test with two fictional accounts. If capacity drops during the sprint, simplify B03 into an expandable row as noted in the contingency plan.
 
 ## Risks to watch this sprint
 
@@ -50,4 +50,4 @@ Review remaining work at the midpoint of the sprint.
 Recommend scope adjustments when necessary.
 
 ### Contingency plan
-If the team falls behind, prioritize creating and browsing text-based item reports. Optional photo uploads and advanced filtering can remain in the backlog until the core workflow is stable.
+If Sprint 1 falls behind, prioritize creating and browsing text-based reports (`B01` and `B02`) and simplify `B03` by showing the full description in an expandable row instead of a separate detail page, while keeping all visibility checks intact.

@@ -9,7 +9,7 @@ Vote order: Beomarc, Marco, Maria, Marc.
 | Item | First votes | Final | What the discussion uncovered |
 |---|---|:---:|---|
 | [B01](https://github.com/kommitment-issues/se-project/issues/12) · Post a found item | 1,&nbsp;5,&nbsp;2,&nbsp;5 | 3 | Higher votes counted required-field checks, the privacy reminder, and saving to the database; the lowest vote saw it as a basic form. |
-| [B02](https://github.com/kommitment-issues/se-project/issues/13) · Browse recent listings | 1,&nbsp;5,&nbsp;2,&nbsp;2 | 3 | The highest vote included first-sprint PHP and SQLite setup during prelim exams; lower votes saw one sorted query and an empty message. |
+| [B02](https://github.com/kommitment-issues/se-project/issues/13) · Browse recent listings | 1,&nbsp;5,&nbsp;2,&nbsp;2 | 3 | The highest vote included first-sprint PHP and SQLite setup plus hidden-item filtering; lower votes saw one sorted query and an empty message. |
 | [B03](https://github.com/kommitment-issues/se-project/issues/14) · Open a listing from the results | 2,&nbsp;2,&nbsp;2,&nbsp;2 | 2 | Reference item: displays one visible listing, hides private details, and blocks direct links to hidden items. |
 | [B04](https://github.com/kommitment-issues/se-project/issues/15) · Report a lost item | 1,&nbsp;5,&nbsp;3,&nbsp;5 | 3 | Higher votes counted the preview-and-edit step before posting; the lowest vote expected reuse of the found-item form. |
 | [B05](https://github.com/kommitment-issues/se-project/issues/16) · Search listing descriptions | 2,&nbsp;5,&nbsp;3,&nbsp;3 | 3 | The highest vote counted testing letter-case differences, empty results, and clearing search while keeping hidden items excluded. |
@@ -28,7 +28,7 @@ We compared our team estimates against Claude using the same twelve [backlog ite
 | Item | Team | AI | Who is closer, and why? |
 |---|---:|---:|---|
 | [B01](https://github.com/kommitment-issues/se-project/issues/12) | 3 | 3 | Tie — Both counted sign-in, the privacy reminder, required-field errors, and saving to the database. |
-| [B02](https://github.com/kommitment-issues/se-project/issues/13) | 3 | 2 | Team — The AI saw one sorted query, while our team counted first-sprint PHP and SQLite setup during prelim week. |
+| [B02](https://github.com/kommitment-issues/se-project/issues/13) | 3 | 2 | Team — The AI saw one sorted query, while our team counted first-sprint PHP and SQLite setup, hidden-item filtering, and empty-state checks. |
 | [B03](https://github.com/kommitment-issues/se-project/issues/14) | 2 | 2 | Tie — Shared 2-point reference item. |
 | [B04](https://github.com/kommitment-issues/se-project/issues/15) | 3 | 3 | Tie — Both balanced reusing the `B01` form against adding the preview-and-edit step. |
 | [B05](https://github.com/kommitment-issues/se-project/issues/16) | 3 | 2 | Team — The search query is small, but testing letter case, empty results, and reset rules with hidden items fits 3 points. |

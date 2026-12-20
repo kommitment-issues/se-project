@@ -18,7 +18,7 @@ Vote order: Beomarc, Marco, Maria, Marc.
 | [B08](https://github.com/kommitment-issues/se-project/issues/19) · Review a pending claim | 2, 5, 5, 5 | 5 | Three members voted 5 because only the responsible finder or a moderator can review clues and the item stays unclaimed until handover. |
 | [B09](https://github.com/kommitment-issues/se-project/issues/20) · Confirm the item was returned | 1, 5, 2, 3 | 3 | The highest vote flagged blocking duplicate confirmations and new claims; others saw a simple status change to Claimed. |
 | [B10](https://github.com/kommitment-issues/se-project/issues/21) · Flag an unsafe listing | 5, 5, 3, 3 | 5 | Higher votes added extra testing time so reporter names and reasons never appear on public pages. |
-| [B11](https://github.com/kommitment-issues/se-project/issues/22) · Hide a reported listing | 3, 5, 2, 5 | 3 | Higher votes noted moderator-only permissions and hiding items across browse, search, and direct links. |
+| [B11](https://github.com/kommitment-issues/se-project/issues/22) · Hide a reported listing | 3, 5, 2, 5 | 5 | Higher votes noted moderator-only permissions and hiding items across browse, search, and direct links. After the AI comparison, the team raised the final from 3 to 5 because hiding also blocks direct links and photos behind moderator checks. |
 | [B12](https://github.com/kommitment-issues/se-project/issues/23) · Attach an optional item photo | 1, 5, 5, 5 | 5 | Three members voted 5 for JPEG/PNG type checks, the 2 MB limit, and photo preview/remove; the lowest vote treated it as a simple file input. |
 
 ## AI comparison
@@ -37,14 +37,14 @@ We compared our team estimates against Claude using the same twelve [backlog ite
 | [B08](https://github.com/kommitment-issues/se-project/issues/19) | 5 | 5 | Tie — Both counted finder and moderator access checks and showing the decision privately to the claimant. |
 | [B09](https://github.com/kommitment-issues/se-project/issues/20) | 3 | 5 | Team — Confirming a return is a simple yes-or-no update handled by one conditional SQLite `UPDATE`, while the AI overestimated simultaneous confirmations on a small campus app. |
 | [B10](https://github.com/kommitment-issues/se-project/issues/21) | 5 | 3 | Team — Saving a report is simple, but our team kept extra testing buffer so reporter details and reasons stay private under RA 10173. |
-| [B11](https://github.com/kommitment-issues/se-project/issues/22) | 3 | 5 | AI — Our raw vote average was 3.75 before rounding to 3, and hiding a listing affects the moderator queue, browse, search, direct links, and photos. |
+| [B11](https://github.com/kommitment-issues/se-project/issues/22) | 5 | 5 | Tie — The AI pointed out that hiding a listing affects the moderator queue, browse, search, direct links, and photos, so the team updated the estimate from 3 to 5 points. |
 | [B12](https://github.com/kommitment-issues/se-project/issues/23) | 5 | 8 | Team — A single optional JPEG/PNG input with browser preview and basic PHP file-type and 2 MB checks is familiar to build without an 8-point workflow. |
 
 ## Three largest differences
 
 1. **[B12](https://github.com/kommitment-issues/se-project/issues/23) · Attach an optional item photo (Team 5 vs. AI 8)** — The AI treated optional photo upload and storage as an 8-point high-risk workflow, while for our developers a single optional JPEG or PNG input with preview and basic PHP file checks is straightforward. We kept the estimate at **5 points**.
-2. **[B11](https://github.com/kommitment-issues/se-project/issues/22) · Hide a reported listing (Team 3 vs. AI 5)** — Our first-round average was 3.75 before rounding down to 3, and the AI pointed out that hiding must block access across browse, search, direct links, and photos behind moderator checks. We updated the final estimate from **3 to 5 points**.
-3. **[B09](https://github.com/kommitment-issues/se-project/issues/20) · Confirm the item was returned (Team 3 vs. AI 5)** — The AI added effort for simultaneous confirmations, while on our campus app confirming handover is a simple authorized update handled by one conditional SQLite query. We kept the estimate at **3 points**.
+2. **[B09](https://github.com/kommitment-issues/se-project/issues/20) · Confirm the item was returned (Team 3 vs. AI 5)** — The AI added effort for simultaneous confirmations, while on our campus app confirming handover is a simple authorized update handled by one conditional SQLite query. We kept the estimate at **3 points**.
+3. **[B10](https://github.com/kommitment-issues/se-project/issues/21) · Flag an unsafe listing (Team 5 vs. AI 3)** — The AI sized saving a report at 3 points, while our team kept extra testing buffer so reporter names and reasons stay private under RA 10173. We kept the estimate at **5 points**.
 
 ## Estimation Considerations
 

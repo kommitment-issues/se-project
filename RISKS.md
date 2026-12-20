@@ -2,7 +2,7 @@
 
 Campus Lost and Found · [Lab 2 risk review](PROCESS.md#risk-review)
 
-Likelihood (L) and impact (I) run from 1 (low) to 3 (high). Score = L × I. Owners are proposed for sprint planning. Each owner watches for the warning sign and coordinates the response.
+Likelihood (L) and impact (I) run from 1 (low) to 3 (high). Score = L × I. Owners are assigned for Sprint 1 planning. Each owner watches for the warning sign and coordinates the response.
 
 | # | Risk | Type | L | I | Score | Response | Owner | Warning sign |
 |---|---|---|---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Likelihood (L) and impact (I) run from 1 (low) to 3 (high). Score = L × I. Owne
 | 6 | Closed listings retain private clues and photos indefinitely. | Legal/Privacy | 2 | 3 | 6 | Avoid — Use fictional data for the demo and require a tested deletion schedule before a real pilot. | Maria Fatima Hanginon | Private proof remains readable after the test deletion deadline. |
 | 7 | Upload validation takes time away from posting and search. | Schedule | 2 | 2 | 4 | Mitigate — Deliver text posts first and schedule the optional upload separately. | Beomarc Andrew D. Cartoneros | Upload work starts before the text-only flow passes its checks. |
 | 8 | Two confirmations overwrite the same handover. | Technical | 1 | 3 | 3 | Mitigate — Update only an unclaimed record and test two simultaneous confirmations. | Marc Restan Revilloza | Both attempts return success for one listing. |
-| 9 | Only one member can recreate the demo database. | People | 2 | 2 | 4 | Mitigate — Document setup and have a second member recreate the sample listings from a clean checkout. | Marco Enrico Go | The second member needs the original developer's local files. |
+| 9 | Bus factor — only one member can recreate the demo database. | People | 2 | 2 | 4 | Mitigate — Document setup and have a second member recreate the sample listings from a clean checkout. | Marco Enrico Go | The second member needs the original developer's local files. |
 | 10 | A claimed or hidden listing still appears available in search. | Technical | 2 | 2 | 4 | Mitigate — Reuse visibility rules on browse, search and detail pages and retest after each status change. | Maria Fatima Hanginon | A hidden record appears in filtered results. |
 
 

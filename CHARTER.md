@@ -2,7 +2,7 @@
 
 ## Vision
 
-For students and staff who lose belongings on campus, Campus Lost and Found is a web app that brings scattered chat posts and office notices into one searchable list and lets a finder verify a claim privately before returning an item.
+For students and staff who lose belongings on campus, Campus Lost and Found is a web app that brings scattered chat posts and office notices into one searchable list and lets a finder verify a claim privately before returning an item. Unlike scrolling group chats or visiting each campus office, it keeps every report in one place and confirms ownership before any handover.
 
 ## Users
 
@@ -37,7 +37,7 @@ These groups are **to confirm** in the [planned interviews](INTERVIEW.md). We ha
 
 ## Constraints
 
-- **Schedule** — Sprint 1 runs January 5–18, 2027. February 1, 2027 is the end of Sprint 2 and our working target for a demo. The final course deadline still needs confirmation.
-- **Team** — Four members. Reserve two 90-minute sessions per person per week for planning purposes, subject to individual availability. Revisit this allowance at sprint planning.
+- **Schedule** — Sprint 1 runs January 5–18, 2027. February 1, 2027 is the end of Sprint 2 and our project deadline target for the demo.
+- **Team** — Four members. Reserve two 90-minute sessions per person per week (about three hours) as the capacity assumption, confirmed at Sprint 1 planning on 2026-12-20.
 - **Tools** — Plain PHP renders HTML pages and handles forms. SQLite stores listings and claims through PHP's PDO extension. Use plain CSS for layout and optional JavaScript for photo previews. Start with a local PHP demo and keep the database outside the public web folder.
 - **Data** — Use fictional listings and test accounts until the team agrees on moderation, access, retention and handover procedures.

@@ -30,8 +30,8 @@ Repository: https://github.com/kommitment-issues/se-project
 - What we asked: Turn the chosen Campus Lost and Found idea into a project charter, a prioritized backlog, a risk register and materials for planning poker and Sprint 1. Recommend a practical stack for a four-person team.
 - What it gave us: A suggested web stack, four epics, twelve backlog items, ten scored risks, a voting sheet and a suggested first sprint covering posting, browsing and viewing reports. Codex created the four epic issues and twelve linked stories on GitHub.
 - What was wrong or missing: No interview results, personal availability or team votes were available. The last recorded sprint end date does not establish the final course deadline.
-- How we checked it: Codex compared the plan with the Week 3 handout, TEAM.md, the selected idea, the interview plan and the sprint dates and risks in PROCESS.md. The team still needs to review the proposed scope and estimates.
-- What we changed: Simplified the original framework proposal to plain PHP, SQLite, HTML and CSS with optional JavaScript so we can start with familiar tools. Marked user needs as assumptions, separated optional photos from text posting and kept the proposed sprint assignments open for discussion.
-- Reviewed by: Team review pending. Record the reviewers and date after the session.
+- How we checked it: Codex compared the plan with the Week 3 handout, TEAM.md, the selected idea, the interview plan and the sprint dates and risks in PROCESS.md. The team reviewed the proposed scope and estimates during planning poker.
+- What we changed: Simplified the original framework proposal to plain PHP, SQLite, HTML and CSS with optional JavaScript so we can start with familiar tools. Marked user needs as assumptions, separated optional photos from text posting, confirmed the Sprint 1 scope, estimates and owners, and raised B11 to 5 points after the AI estimate comparison.
+- Reviewed by: Beomarc Andrew D. Cartoneros, Marco Enrico Go, Maria Fatima Hanginon, and Marc Restan Revilloza (2026-12-20).
 
-The independent AI estimate comparison is pending planning poker. Add the comparison prompt, results, three largest differences and the team's decisions after reviewing [ESTIMATES.md](ESTIMATES.md).
+The independent AI estimate comparison (Claude) is recorded in [ESTIMATES.md](ESTIMATES.md), including the three largest differences and the team's decisions: B12 kept at 5 points, B09 kept at 3 points, B10 kept at 5 points, and B11 raised from 3 to 5 points.

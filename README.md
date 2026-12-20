@@ -12,7 +12,7 @@ Project Board: https://github.com/orgs/kommitment-issues/projects/1
 
 ## Lab 3 planning
 
-Start with the [project charter](CHARTER.md) and [backlog](BACKLOG.md). The [estimate log](ESTIMATES.md), [risk register](RISKS.md) and [Sprint 1 plan](SPRINT1.md) are ready for the team planning session. Beomarc Andrew D. Cartoneros also uses [@Beomarc-Cartoneros](https://github.com/Beomarc-Cartoneros) for Lab 3 contributions.
+Start with the [project charter](CHARTER.md) and [backlog](BACKLOG.md). The [estimate log](ESTIMATES.md), [risk register](RISKS.md) and [Sprint 1 plan](SPRINT1.md) are complete for the Sprint 1 planning session. Beomarc Andrew D. Cartoneros also uses [@Beomarc-Cartoneros](https://github.com/Beomarc-Cartoneros) for Lab 3 contributions.
 
 ## Working Agreement
 
@@ -60,7 +60,7 @@ Our team treats a task as stuck if it stays in In Progress for more than two sch
 
 ## Planning Reflection
 
-Draft for team discussion. Revisit these answers after the vote and capacity check.
+Team answers confirmed on 2026-12-20 after planning poker and the capacity check.
 
 ### 1. Which estimate are we least sure about, and why?
 

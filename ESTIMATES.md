@@ -7,7 +7,7 @@ Reference item: [#14](https://github.com/kommitment-issues/se-project/issues/14)
 Vote order: Beomarc, Marco, Maria, Marc.
 
 | Item | First votes | Final | What the discussion uncovered |
-|---|---|---:|---|
+|---|---|:---:|---|
 | [B01](https://github.com/kommitment-issues/se-project/issues/12) · Post a found item | 1,&nbsp;5,&nbsp;2,&nbsp;5 | 3 | Higher votes counted required-field checks, the privacy reminder, and saving to the database; the lowest vote saw it as a basic form. |
 | [B02](https://github.com/kommitment-issues/se-project/issues/13) · Browse recent listings | 1,&nbsp;5,&nbsp;2,&nbsp;2 | 3 | The highest vote included first-sprint PHP and SQLite setup during prelim exams; lower votes saw one sorted query and an empty message. |
 | [B03](https://github.com/kommitment-issues/se-project/issues/14) · Open a listing from the results | 2,&nbsp;2,&nbsp;2,&nbsp;2 | 2 | Reference item: displays one visible listing, hides private details, and blocks direct links to hidden items. |

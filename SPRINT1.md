@@ -6,7 +6,7 @@
 
 ## Capacity notes
 
-Confirmed capacity uses the charter's planning assumption of three hours per member per week: four members × 3 hours × 2 weeks ≈ **24 hours** for Sprint 1. All four members have prelim exams during January 5–18, 2027, which reduces the time actually available, so the team commits to less than the full allowance.
+Confirmed capacity uses the charter's planning assumption of three hours per member per week: four members × 3 hours × 2 weeks ≈ **24 hours** for Sprint 1. Because all four members have prelim exams during January 5–18, 2027, we plan for roughly half that allowance (~12–16 hours) and start small with **8 points** across three core stories.
 
 Possible meeting windows are Mondays, Fridays and Sundays, plus Wednesday and Thursday afternoons. These are class-free windows only.
 
@@ -32,7 +32,7 @@ The team starts with one path from posting to viewing. These [backlog items](BAC
 ## Risks to watch this sprint
 
 - [Risk 1](RISKS.md) — The first form sets the standard for what becomes public. Why now: B01 is the first story in the sprint and the privacy reminder ships in it. Beomarc will check the warning and compare public fields with the stored record using fictional data.
-- [Risk 3](RISKS.md) — This is the first sprint, so the team has no measured velocity. Why now: prelim exams reduce availability during January 5–18 and the team has no velocity data yet. Marco will compare progress against confirmed availability at the midpoint and flag any missing owner.
+- [Risk 3](RISKS.md) — This is the first sprint, so the team has no measured velocity. Why now: prelim exams reduce availability during January 5–18 and the team has no velocity data yet. Marco will compare progress against confirmed availability at the midpoint and flag any stalled or blocked item.
 
 ## Sprint Monitoring and Coordination
 ### Sprint schedule
